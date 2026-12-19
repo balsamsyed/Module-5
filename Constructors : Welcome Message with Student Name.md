@@ -24,11 +24,14 @@ obj.display()
 ```
 
 
+
+
 ## Output
 ```
 Enter student name: Balsam
 Welcome Balsam
 ```
+
 
 
 ## Result
